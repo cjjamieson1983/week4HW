@@ -1,0 +1,45 @@
+Network Architecture
+Region Ohio
+
+10.210.0.0/16
+
+10.210.1.0/24
+10.210.2.0/24
+10.210.3.0/24
+10.210.4.0/24
+
+10.210.11.0/24
+10.210.12.0/24
+10.210.13.0/24
+10.210.14.0/24
+
+10.210.21.0/24
+10.210.22.0/24
+10.210.23.0/24
+10.210.24.0/24
+
+Build Notes
+
+1. Do network Architecture
+2. Build VPC
+3. build SG				SG Rules
+	Security Group public
+	Security Group public
+4. Build Windows server public
+5. Build Linux server private
+6. connect & test
+
+Username Admin
+Password  Bpf=JQNH$hW.BB9wuPF2GJ4xoau3uv@l
+
+General Notes
+
+Bastion host = Intermediary between internet and private subnets. Located in a public subnet
+
+RDP= remote desktop protocol port 3389. used to connect to windows server/machines.
+
+RDP connect Process = Click Connect to instance Choose RDP client, Click downloads-Download Associated Private Key. Click Get password. Copy and Save Username and password in your notes.
+
+
+
+Windows Instances Need More Resources than Linux instances. 2vcpu 8 GB minimum
